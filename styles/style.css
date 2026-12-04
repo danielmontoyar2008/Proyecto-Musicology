@@ -9,3 +9,15 @@
 body {
     font-family: "Montserrat", sans-serif;
 }
+
+header {
+    background-color: #303030;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    #lupa {
+        width: 35px;
+        height: 35px;
+    }
+}
