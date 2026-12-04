@@ -21,3 +21,22 @@ header {
         height: 35px;
     }
 }
+
+.hero {
+    background-image: url("../assets/images/pic02.png");
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 70px;
+    .hero-content {
+        max-width: 400px;
+    }
+    button {
+        background-color: #ff6309;
+        text-decoration: none;
+        display: in;
+    }
+}
